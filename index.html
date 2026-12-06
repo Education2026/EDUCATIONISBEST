@@ -727,7 +727,7 @@ async function showDashboard(user) {
   
   const {data: profile, error} = await sb  
     .from("profiles")  
-    .select("id,full_name,referral_code,referred_by,role,created_at")  
+    .select("id,full_name,referral_code,referred_by,role,created_at,address") 
     .eq("id", user.id)  
     .single();  
   
